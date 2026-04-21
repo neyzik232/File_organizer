@@ -92,3 +92,9 @@ Organized_Files/
 - If you use move mode, files are removed from the source after moving
 - Hidden files (dotfiles, `__MACOSX`, etc.) are automatically ignored
 - If a file with the same name already exists at the destination, it gets renamed with a counter suffix instead of being overwritten
+
+---
+
+## Author
+
+GitHub: https://github.com/neyzik232
